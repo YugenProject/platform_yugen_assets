@@ -41,7 +41,6 @@ chmod 644 "$dest"
 
 echo "Added $codename.$ext"
 echo "Next steps:"
-echo "  git checkout -b device/$codename"
 echo "  git add $codename.$ext"
 echo "  git commit -m \"devices: Add $codename\""
 echo "  git push origin HEAD  # then open a PR"
